@@ -1,0 +1,27 @@
+body {
+  font-family: Arial;
+  margin:0;
+  padding:0;
+}
+
+.container {
+  max-width: 1200px;
+  margin:0 auto;
+  text-align: center;
+}
+
+header {
+  margin-bottom:20px;
+}
+
+h1 {
+  color: 333;
+}
+
+section {
+  margin:20px 0;
+}
+
+footer {
+  margin-top: 20px;
+}
